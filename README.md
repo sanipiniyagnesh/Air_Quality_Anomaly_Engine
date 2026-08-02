@@ -1,4 +1,5 @@
 # 🌿 Real-Time Air Quality & Industrial Emissions Anomaly Engine
+🚀 **Live Web App Demo:** [Click Here to View Live Streamlit App](https://air-quality-anomaly-engine-yagneswar.streamlit.app)
 
 An environmental anomaly detection engine built on atmospheric telemetry datasets using a cost-sensitive **Random Forest Classifier** and an interactive monitoring UI built with **Streamlit**.
 
